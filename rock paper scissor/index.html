@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Rock Paper Scissor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <center>
+        <header>
+            <h1>ROCK PAPER SCISSOR</h1>
+        </header>
+
+        <main>
+
+            <h2>choose your move</h2>
+
+            <div class="choices">
+
+                <div class="choice" onclick="playGame('rock')">
+                    <img src="stone.png" alt="Rock">
+                    <p>rock</p>
+                </div>
+
+                <div class="choice" onclick="playGame('paper')">
+                    <img src="paper.png" alt="Paper">
+                    <p>paper</p>
+                </div>
+
+                <div class="choice" onclick="playGame('scissor')">
+                    <img src="scissor.png" alt="Scissor">
+                    <p>scissor</p>
+                </div>
+
+            </div>
+
+            <div class="score">
+                <div>
+                    <h2 id="userScore">0</h2>
+                    <p>USER</p>
+                </div>
+
+                <div>
+                    <h2 id="aiScore">0</h2>
+                    <p>AI</p>
+                </div>
+            </div>
+
+            <h2 id="result">Choose your move to start</h2>
+
+        </main>
+
+    </center>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
