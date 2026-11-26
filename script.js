@@ -18,7 +18,7 @@ function playGame(user) {
     }
 
     if (user === aiChoose) {
-        document.getElementById("result").innerText = "It's a Draw!";
+        document.getElementById("result").innerText = "It's a draww";
     }
 
     else if (
@@ -28,7 +28,7 @@ function playGame(user) {
     ) {
         userScore++;
         document.getElementById("result").innerText =
-            "You Won! AI chose " + aiChoose;
+            "You won,AI chose " + aiChoose;
     }
 
     else {
